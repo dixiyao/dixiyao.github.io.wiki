@@ -63,6 +63,7 @@ quantizer:
  _component_: torchtune.utils.quantization.Int4WeightOnlyQuantizer
  groupsize: 256
 ```
+Here is an example of the [quantization.yml](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/fintune_llm/quantization_llama3_8b.yml)
 
 You will get this output and the saved model 
 ```
@@ -101,6 +102,8 @@ quantizer:
  _component_: torchtune.utils.quantization.Int4WeightOnlyQuantizer
  groupsize: 256
 ```
+
+Here is an example of the [generation.yml](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/fintune_llm/generation_llama3_8b.yml)
 
 And then you can have some fun
 
@@ -148,6 +151,8 @@ quantizer:
  _component_: torchtune.utils.quantization.Int4WeightOnlyQuantizer
  groupsize: 256
 ```
+
+Here is an example of the [evaluation.yml](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/fintune_llm/evaluation_llama3_8b.yml)
 
 and then you can use the command
 ```
@@ -230,6 +235,8 @@ dataset:
 ```
 
 And then you can use the customized dataset to do supervised fine-tuning.
+
+Here is the [configuration file](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/fintune_llm/example_BWBdataset_llama3_8B_qlora_single_device.yaml) I used to fine-tune a Llama3-8b model with BWB dataset. And the [code](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/fintune_llm/bwb.py) for the Dataset class of BWB dataset.
 
 Please refer to more details about dataset configuration in `torchtune` [here](https://pytorch.org/torchtune/stable/tutorials/datasets.html).
 
