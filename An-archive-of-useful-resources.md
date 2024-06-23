@@ -12,8 +12,15 @@ Graduate Chinese Engineering Students](https://github.com/dixiyao/dixiyao.github
 - [The Value of Weekly Reports](https://github.com/dixiyao/dixiyao.github.io/tree/master/references_archive/paper_writing) by Srinivasan Keshav.
 
 ## Books
+- [Computer Organization and Design](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Computer%20Organization%20and%20Design%204th.pdf) by David A. Patterson and John L. Hennessy.
+- [Computer Architecture: A Quantitative Approach](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Computer%2BArchitecture%2B5th%2Bedition.pdf) by  David A. Patterson and John L. Hennessy.
+- [The 80x86 IBM PC and Compatible Computers](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Book_8086.pdf) by Muhammad Ali Mazidi and Janice Gillispie Mazidi. 
+- [Concrete Mathematics](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Concrete%20Mathematics%202e.pdf) by Ronald L. Graham, Donald E. Knut, and Oren Patashnik.
+- [Operating System Concepts (10th edition)](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Operating%20System%20Concepts%2C%2010th%20Edition_compressed%20(1).pdf) by Abraham Silberschatz, Peter Baer Galvin, and Greg Gagne.
 - [Convex Optimization](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Stephen-Boyd-Convex-Optimization.pdf) by Stephen Boyd.
 - [Reinforcement Learning](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/RLbook2018.pdf) by  Richard S. Sutton and Andrew G. Barton.
+- [Fundamentals of Electric Circuits](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Fundamentals%20Of%20Electric%20Circuits.pdf) by Charles K. Alexander and Matthew N.O. Sadiku
+
 
 ## CheatSheets
 - [Artificial Intelligence](https://stanford.edu/~shervine/teaching/cs-221/)
