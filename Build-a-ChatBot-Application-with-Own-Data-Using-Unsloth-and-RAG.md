@@ -203,5 +203,18 @@ Apart from these, we need to set some secret in the space. In the settings, we n
 For example, we need to put the secrets like tokens and passwords here.
 
 ### Interface
-There are different options for the interface. Here I choose the interface with Gradio. The code of the interface is at [`app.py`](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/hugging_face/app.py)
+There are different options for the interface. Here I choose the interface with Gradio. The code of the interface is at [`app.py`](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/hugging_face/app.py). As my application is still under testing, I put the password and username here.
+![](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/pictures/app.png)
+The internal interface is like this:
+![](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/pictures/chatbot.png)
+And we can start the chatting.
 
+The complete code for this app is in my [Hugging Face space](https://huggingface.co/spaces/dixiyao/chatbot-professor).
+
+### Last Step!
+
+In the last step, embed this space and share to others!
+![](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/pictures/embed.png)
+
+Here is my application:
+**[LINK](https://dixiyao-chatbot-professor.hf.space)**!!
