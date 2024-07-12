@@ -174,3 +174,14 @@ dpo_trainer = DPOTrainer(
 dpo_trainer.train()
 ```
 An important hyper-parameter is `num_train_epoch` where `3` should be enough. The complete script is in this [link](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/finetune/dpo.py).
+
+You can check my fine-tuned model on my [Hugging Face](https://huggingface.co/dixiyao/professor-bot-dpo_3epochs).
+
+## RAG
+RAG is a type of methods where we do no change the model weights. *RAG is an AI framework for retrieving facts from an external knowledge base to ground large language models (LLMs) on the most accurate, up-to-date information and to give users insight into LLMs' generative process.*. So, to do this, we can revise the previous dataset to keep some data which are especially important for the LLM to use.
+
+Before, we start the RAG. We first need to upload our model to the Hugging Face.  So, when we use the Hugging Face space, we can directly use the Hugging Face API to load the model rather than Unsloth, which increase the compatibility. Here is the [script](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/hugging_face/upload_huggingface.py) for uploading model. *Note, you need to prepare a write token for this*. 
+
+We will use the `langchain` to do the task of document retrieval. You can find the complete [script](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/hugging_face/rag.py) of RAG here.
+
+
