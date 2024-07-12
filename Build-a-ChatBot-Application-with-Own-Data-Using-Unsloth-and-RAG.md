@@ -184,4 +184,19 @@ Before, we start the RAG. We first need to upload our model to the Hugging Face.
 
 We will use the `langchain` to do the task of document retrieval. You can find the complete [script](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/hugging_face/rag.py) of RAG here.
 
+## Deploy the Application
+With all these set, we are going to deploy the model on the Hugging Face. We need to start a Hugging Face and select the corresponding computing unit. I would recommend `ZeroGPUA100` which is free for Hugging Face Pro users. To use this type of resource, we need to enable the `Dev mode`. You can explore more about `ZeroGPU` [here](https://huggingface.co/zero-gpu-explorers). The documents about HuggingFace space are [here](https://huggingface.co/docs/hub/en/spaces-overview).
+
+### Requirements and Set up
+To enable the `ZeroGPUA100`, in our scripts of using LLM to generate text, we need to add `@spaces.GPU` before the function. For example
+```
+    @spaces.GPU
+    def generate(self, query, retrieved_context):
+        ...
+```
+
+We also need to prepare a `requirements.txt` to include the necessary packages.
+
+Apart from these, we need to set some secret in the space. In the settings, we need to put all needed environment variables and secrets here.
+![](https://github.com/dixiyao/dixiyao.github.io/blob/master/website_resources/tutorials/chatbot/pictures/variables.png)
 
