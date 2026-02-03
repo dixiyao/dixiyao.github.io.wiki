@@ -12,6 +12,7 @@ Graduate Chinese Engineering Students](https://github.com/dixiyao/dixiyao.github
 - [The Value of Weekly Reports](https://github.com/dixiyao/dixiyao.github.io/tree/master/references_archive/paper_writing) by Srinivasan Keshav.
 
 ## Books
+- [Reinforcement Learning from Human Feedback](https://rlhfbook.com/) by Nathan Lambert
 - [Computer Organization and Design](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Computer%20Organization%20and%20Design%204th.pdf) by David A. Patterson and John L. Hennessy.
 - [Computer Architecture: A Quantitative Approach](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Computer%2BArchitecture%2B5th%2Bedition.pdf) by  David A. Patterson and John L. Hennessy.
 - [The 80x86 IBM PC and Compatible Computers](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/books/Book_8086.pdf) by Muhammad Ali Mazidi and Janice Gillispie Mazidi. 
