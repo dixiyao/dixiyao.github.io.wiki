@@ -5,6 +5,9 @@
 - [CCF Deadlines](https://ccfddl.github.io/)
 
 ## Paper Writing and Presentation
+- [Color Schemes & Palettes for Designers](https://www.schemecolor.com/)
+- [Flaticon](https://www.flaticon.com/)
+- [Capra Style Guide](https://capra.cs.cornell.edu/styleguide/#citet)
 - [The Most Common Habits from more than 200 English Papers written by
 Graduate Chinese Engineering Students](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/paper_writing/The%20Most%20Common%20Habits%20from%20more%20than%20200%20English%20Papers%20written.pdf) by Felicia Brittman.
 - [Writing Perfect Papers](https://github.com/dixiyao/dixiyao.github.io/blob/master/references_archive/paper_writing/writing-perfect-papers-2021.pdf) by Baochun Li.
