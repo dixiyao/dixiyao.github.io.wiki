@@ -46,6 +46,10 @@ Graduate Chinese Engineering Students](https://github.com/dixiyao/dixiyao.github
 - [Machine Learning](https://stanford.edu/~shervine/teaching/cs-229/)
 - [Deep Learning](https://stanford.edu/~shervine/teaching/cs-230/)
 
+## Fellowships and Grant
+- [SPAR](https://sparai.org/)
+- [MATS](https://www.matsprogram.org/)
+
 ## Uchicago CS PhD
 - [Handbook](https://cs.uchicago.edu/wp-content/uploads/2026/09/CS-PhD-Handbook-2026-2027.pdf)
 - [Practicum Option](https://universityofchicago.formstack.com/forms/practicum_option_request_form)
